@@ -165,17 +165,58 @@ textarea {
   background: var(--chip-hover);
 }
 
+#swap-btn span {
+  display: inline-block;
+  transition: transform 0.2s;
+}
+
 @media (max-width: 600px) {
+  header {
+    padding: 24px 16px 16px;
+  }
+
+  header h1 {
+    font-size: 1.6rem;
+  }
+
   .translator {
     flex-direction: column;
     margin: 16px;
   }
 
+  textarea, #output-text {
+    min-height: 130px;
+  }
+
+  textarea {
+    font-size: 16px; /* stops iOS zooming in on focus */
+  }
+
+  /* the bar between the two panels: full width, arrow turned to point up and down */
   #swap-btn {
+    border: none;
     border-top: 1px solid var(--border);
     border-bottom: 1px solid var(--border);
-    padding: 10px 0;
+    padding: 8px 0;
     width: 100%;
+    min-height: 44px;
+  }
+
+  #swap-btn span {
     transform: rotate(90deg);
+  }
+
+  #translate-btn {
+    width: calc(100% - 32px);
+    max-width: 420px;
+    min-height: 48px;
+  }
+
+  .examples {
+    padding: 0 16px 32px;
+  }
+
+  .chip {
+    padding: 10px 14px;
   }
 }
